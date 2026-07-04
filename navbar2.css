@@ -1,0 +1,63 @@
+body{
+    margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  background-color: #DADADA;
+}
+
+.header{
+    display: grid;
+    height: 130px;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    justify-items: center;
+    background-color: #0F172A;
+    padding: 0;
+}
+
+.logo{
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img{
+    width: 234px;
+    height: auto;
+    display: block;
+}
+
+
+.entcart{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+
+.entbutton{
+     line-height:1;
+    width: 105px;
+    font-size: 24px;
+}
+
+
+.nav-links{
+display: flex;
+    gap: 60px;
+}
+.nav-links a{
+    text-decoration: none;
+    font-size: 24px;
+    color: #ffffff;
+    transition: color 0.2s ease;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+a:hover{
+    color: #009DFF;
+}

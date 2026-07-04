@@ -1,0 +1,928 @@
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.intput {
+    position: relative;
+    width: 100%;
+}
+
+.intput button {
+    position: relative;
+    left: 66px;
+    top: 64%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+}
+
+.lupabuscalink {
+    position: relative;
+    left: 66px;
+    top: 64%;
+    transform: translateY(-50%);
+    display: inline-block;
+}
+
+.si {
+    width: 1222px;
+    max-width: 1222px;
+    height: 47px;
+    padding: 0 55px 0 25px;
+    border-radius: 999px;
+    background-color: #000000;
+    border: none;
+    color: #FFFFFF;
+    text-align: left;
+    padding-left: 7vh;
+    font-size: 16px;
+    font-family: "Mulish", sans-serif;
+    box-sizing: border-box;
+}
+
+
+
+.si::placeholder {
+    text-align: left;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-family: "Mulish", sans-serif;
+}
+
+.intput {
+    display: flex;
+    width: 100%;
+    height: -4vh;
+    justify-content: center;
+}
+
+.bannersect {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bannerimg {
+    display: flex;
+    width: 1090px;
+    height: 520px;
+    border-radius: 65px;
+    margin-top: 2vh;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+    justify-items: center;
+    align-items: center;
+
+}
+
+
+
+.prod1 {
+    display: flex;
+    width: 279px;
+    height: 387px;
+    flex-direction: column;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+
+
+}
+
+.linkprodindex {
+    color: inherit;
+    text-decoration: none;
+}
+
+.aling {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pl {
+
+    font-size: 18px;
+    width: 85%;
+    margin-top: -2vh;
+    display: flex;
+    color: #424141;
+    text-align: left;
+}
+
+.aling2 {
+    display: flex;
+    height: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.preco {
+    margin-left: 3vh;
+    color: #005ED8;
+    font-size: 24px;
+}
+
+.entcart22 {
+    display: flex;
+    justify-content: center;
+    margin-right: 3vh;
+    background-color: #E8E7E7;
+    padding: 10px;
+    border-radius: 20px;
+    width: 37px;
+    height: 34px;
+}
+
+
+.footer {
+    width: 100%;
+    height: 118px;
+    background: #131B31;
+    margin-top: auto;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    padding: 18px 32px;
+    box-sizing: border-box;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 12px 40px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.footer-text {
+    color: #fff;
+    text-align: right;
+    font-size: 20px;
+    font-family: "Bebas Neue", sans-serif;
+    line-height: 1.2;
+}
+
+.footer-text p {
+    margin: 0;
+}
+
+
+
+.pag432 {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pag432 h1 {
+    font-size: 110px;
+    font-family: "Bebas Neue", sans-serif;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.pag432 p {
+    font-size: 36px;
+    width: 1088px;
+    font-family: "Mulish", sans-serif;
+    color: #000000;
+}
+
+
+
+.pagprod {
+    display: grid;
+    grid-template-columns: repeat(3, 279px);
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    gap: 55px 135px;
+    justify-items: center;
+    align-items: start;
+    padding: 5vh 0;
+}
+
+.linkprod {
+    display: grid;
+    color: inherit;
+    text-decoration: none;
+}
+
+.prod2pag {
+    display: grid;
+    grid-template-rows: 190px 92px 1fr 55px;
+    width: 279px;
+    height: 387px;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.alingprod {
+    display: grid;
+    justify-items: center;
+    align-items: start;
+    grid-row: 1 / 4;
+    grid-template-rows: 190px 92px 1fr;
+}
+
+.alingprod img {
+    width: 239px;
+    height: 190px;
+    object-fit: contain;
+}
+
+.plprod {
+    font-size: 18px;
+    width: 85%;
+    display: grid;
+    color: #424141;
+    text-align: left;
+    align-items: start;
+}
+
+.precoprod {
+    color: #005ED8;
+    font-size: 24px;
+    display: grid;
+    align-items: end;
+    padding-bottom: 14px;
+}
+
+.aling2prod {
+    display: grid;
+    grid-template-columns: 42px auto;
+    grid-row: 4;
+    height: 55px;
+    background-color: #0FB122;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 16px;
+    font-family: "Mulish", sans-serif;
+    color: #FFFFFF;
+}
+
+.cartprod {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    width: 37px;
+    height: 34px;
+    background-color: #0A7A18;
+    border-radius: 20px;
+}
+
+.cartprod img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+
+
+
+.pagproduto {
+    display: grid;
+    grid-template-columns: 1fr 390px;
+    flex: 1;
+    align-items: center;
+    gap: 90px;
+    background-color: #FFFFFF;
+    padding: 42px 80px 42px 80px;
+    box-sizing: border-box;
+}
+
+.fotoproduto {
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
+
+.fotoproduto img {
+    width: 560px;
+    max-width: 100%;
+    height: auto;
+}
+
+.infoproduto {
+    display: grid;
+    align-content: start;
+    width: 390px;
+    min-height: 520px;
+    background-color: #131B31;
+    padding: 66px 36px 40px 36px;
+    box-sizing: border-box;
+}
+
+.infoproduto h1 {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-family: "Bebas Neue", sans-serif;
+    line-height: 1.35;
+    margin: 0;
+}
+
+.precoproduto {
+    color: #FFFFFF;
+    font-size: 32px;
+    font-family: "Bebas Neue", sans-serif;
+    margin-top: 30px;
+}
+
+.avaliacaoproduto {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 6px;
+    margin-top: 28px;
+}
+
+.avaliacaoproduto span {
+    color: #FFD600;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.avaliacaoproduto p {
+    color: #FFFFFF;
+    font-size: 12px;
+    font-family: "Bebas Neue", sans-serif;
+    margin: 0;
+}
+
+.infoproduto button {
+    height: 58px;
+    background-color: #0FB122;
+    border: none;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-family: "Bebas Neue", sans-serif;
+    cursor: pointer;
+    margin-top: 88px;
+    transition: background-color 0.2s ease;
+}
+
+.infoproduto button:hover {
+    background-color: #0A7A18;
+}
+
+
+
+
+.pagcontatosec {
+    display: grid;
+    width: 100%;
+    flex: 1;
+    justify-items: center;
+    align-content: start;
+    background-color: #FFFFFF;
+    padding-bottom: 48px;
+    box-sizing: border-box;
+}
+
+.pagcontatosec h1 {
+    font-size: 88px;
+    font-family: "Bebas Neue", sans-serif;
+    color: #000000;
+    margin: 0;
+    line-height: 1;
+    padding-top: 16px;
+    padding-bottom: 14px;
+}
+
+.formcontato {
+    display: grid;
+    width: 720px;
+    min-height: 560px;
+    background-color: #071120;
+    border-radius: 14px;
+    padding: 34px 85px 28px 85px;
+    box-sizing: border-box;
+}
+
+.formcontato label {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-family: "Mulish", sans-serif;
+    margin-bottom: 10px;
+}
+
+.formcontato input {
+    height: 36px;
+    background-color: #121E31;
+    border: 1px solid #273650;
+    border-radius: 4px;
+    color: #FFFFFF;
+    margin-bottom: 22px;
+    font-family: "Mulish", sans-serif;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+.formcontato textarea {
+    height: 160px;
+    background-color: #121E31;
+    border: 1px solid #273650;
+    border-radius: 4px;
+    color: #FFFFFF;
+    resize: none;
+    margin-bottom: 32px;
+    font-family: "Mulish", sans-serif;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.formcontato button {
+    height: 44px;
+    background-color: #2673FF;
+    border: none;
+    border-radius: 4px;
+    color: #FFFFFF;
+    font-family: "Mulish", sans-serif;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.formcontato button:hover {
+    background-color: #005ED8;
+}
+
+
+
+
+.pagcadastrosec {
+    display: grid;
+    width: 100%;
+    flex: 1;
+    justify-items: center;
+    align-content: start;
+    background-color: #FFFFFF;
+    padding-bottom: 40px;
+    box-sizing: border-box;
+}
+
+.pagcadastrosec h1 {
+    font-size: 84px;
+    font-family: "Bebas Neue", sans-serif;
+    color: #000000;
+    margin: 0;
+    line-height: 1;
+    padding-top: 16px;
+    padding-bottom: 18px;
+}
+
+.formcadastro {
+    display: grid;
+    grid-template-columns: 300px 360px;
+    column-gap: 55px;
+    width: 760px;
+    min-height: 520px;
+    background-color: #131B31;
+    border-radius: 18px;
+    padding: 38px 50px 38px 50px;
+    box-sizing: border-box;
+}
+
+.formcadastro label {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.formcadastro input {
+    height: 36px;
+    background-color: #121E31;
+    border: 1px solid #273650;
+    border-radius: 8px;
+    color: #FFFFFF;
+    padding: 0 8px;
+    box-sizing: border-box;
+}
+
+.cadastrocol1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-content: start;
+    row-gap: 12px;
+}
+
+.cadastrocol2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-content: start;
+    justify-items: center;
+    row-gap: 18px;
+}
+
+.cadastrogridend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 48px;
+    width: 100%;
+}
+
+.cadastrogridend div {
+    display: grid;
+    justify-items: center;
+    row-gap: 8px;
+}
+
+.cadastrogridend input {
+    width: 140px;
+}
+
+.estadoinput {
+    width: 160px;
+}
+
+.checksconta {
+    display: grid;
+    row-gap: 8px;
+    margin-top: 6px;
+    justify-self: center;
+}
+
+.checksconta label {
+    display: grid;
+    grid-template-columns: 16px auto;
+    align-items: center;
+    column-gap: 8px;
+    font-size: 12px;
+    font-family: "Mulish", sans-serif;
+    text-transform: uppercase;
+}
+
+.checksconta input {
+    width: 16px;
+    height: 16px;
+    padding: 0;
+}
+
+.formcadastro button {
+    width: 200px;
+    height: 42px;
+    background-color: #0FB122;
+    border: none;
+    color: #000000;
+    font-family: "Bebas Neue", sans-serif;
+    cursor: pointer;
+    justify-self: center;
+    transition: background-color 0.2s ease;
+}
+
+.formcadastro button:hover {
+    background-color: #0A7A18;
+    color: #FFFFFF;
+}
+
+
+
+
+.pagbusca {
+    display: grid;
+    grid-template-columns: 162px 1fr;
+    flex: 1;
+    gap: 36px;
+    background-color: #DADADA;
+    padding: 16px 24px 30px 24px;
+    box-sizing: border-box;
+}
+
+.filtrobusca {
+    display: grid;
+    align-content: start;
+    width: 162px;
+    min-height: 452px;
+    background-color: #FFFFFF;
+    border-radius: 18px;
+    padding: 48px 20px;
+    box-sizing: border-box;
+    font-family: "Mulish", sans-serif;
+}
+
+.precobusca {
+    font-size: 18px;
+}
+
+.labelsbusca {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+.inputsbusca {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    margin-top: 8px;
+}
+
+.inputsbusca input {
+    width: 42px;
+    height: 20px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.marcasbusca {
+    font-size: 18px;
+    margin-top: 34px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.checksbusca {
+    display: grid;
+    gap: 10px;
+    margin-top: 16px;
+    background-color: #CCCCCC;
+    border-radius: 5px;
+    padding: 10px 8px;
+    font-size: 11px;
+}
+
+.checksbusca label {
+    display: grid;
+    grid-template-columns: 14px 1fr;
+    align-items: center;
+    gap: 8px;
+}
+
+.checksbusca input {
+    width: 14px;
+    height: 14px;
+}
+
+.areabusca {
+    display: grid;
+    align-content: start;
+}
+
+.resultadosbusca {
+    display: grid;
+    grid-template-columns: repeat(3, 279px);
+    justify-content: center;
+    gap: 90px;
+    margin-top: 60px;
+}
+
+.cardbusca {
+    display: grid;
+    grid-template-rows: 190px 92px 45px 55px;
+    width: 279px;
+    height: 387px;
+    background-color: #FFFFFF;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.imgbusca {
+    display: grid;
+    justify-items: center;
+    align-items: end;
+}
+
+.imgbusca img {
+    width: 239px;
+    height: 190px;
+    object-fit: contain;
+}
+
+.textobusca {
+    width: 85%;
+    justify-self: center;
+    color: #424141;
+    font-size: 18px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.precoresultbusca {
+    justify-self: center;
+    color: #005ED8;
+    font-size: 24px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.btnbusca {
+    display: grid;
+    grid-template-columns: 29px auto;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #E8E7E7;
+    font-family: "Mulish", sans-serif;
+    font-size: 16px;
+    color: #000000;
+}
+
+.btnbusca img {
+    width: 29px;
+    height: 28px;
+    object-fit: contain;
+}
+
+
+
+
+.pagpedidos {
+    display: grid;
+    width: 100%;
+    flex: 1;
+    align-content: start;
+    justify-items: center;
+    background-color: #DADADA;
+    padding-bottom: 48px;
+    box-sizing: border-box;
+}
+
+.pagpedidos h1 {
+    font-size: 88px;
+    font-family: "Bebas Neue", sans-serif;
+    color: #000000;
+    margin: 0;
+    line-height: 1;
+    padding-top: 24px;
+    padding-bottom: 40px;
+}
+
+.listapedidos {
+    display: grid;
+    width: 90%;
+    max-width: 1280px;
+    row-gap: 52px;
+}
+
+.pedidoitem {
+    display: grid;
+    grid-template-columns: 150px 1fr 160px;
+    align-items: center;
+    min-height: 120px;
+    background-color: #FFFFFF;
+    padding: 0 36px;
+    box-sizing: border-box;
+}
+
+.pedidoitem img {
+    width: 118px;
+    height: 82px;
+    object-fit: contain;
+}
+
+.textopedido {
+    display: grid;
+    align-content: center;
+}
+
+.textopedido span {
+    font-size: 30px;
+    color: #000000;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.textopedido p {
+    font-size: 20px;
+    color: #000000;
+    font-family: "Bebas Neue", sans-serif;
+    margin: 0;
+}
+
+.pedidoitem a {
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    width: 140px;
+    height: 44px;
+    background-color: #0FB122;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-family: "Bebas Neue", sans-serif;
+    text-decoration: none;
+}
+
+
+
+
+.pagcarrinho {
+    display: grid;
+    width: 100%;
+    flex: 1;
+    align-content: start;
+    justify-items: center;
+    background-color: #DADADA;
+    padding-bottom: 48px;
+    box-sizing: border-box;
+}
+
+.pagcarrinho h1 {
+    font-size: 88px;
+    font-family: "Bebas Neue", sans-serif;
+    color: #000000;
+    margin: 0;
+    line-height: 1;
+    padding-top: 24px;
+    padding-bottom: 40px;
+}
+
+.listacarrinho {
+    display: grid;
+    width: 90%;
+    max-width: 1280px;
+    row-gap: 34px;
+}
+
+.carrinhoitem {
+    display: grid;
+    grid-template-columns: 150px 1fr 160px;
+    align-items: center;
+    min-height: 120px;
+    background-color: #FFFFFF;
+    padding: 0 36px;
+    box-sizing: border-box;
+}
+
+.carrinhoitem img {
+    width: 118px;
+    height: 82px;
+    object-fit: contain;
+}
+
+.textocarrinho {
+    display: grid;
+    align-content: center;
+}
+
+.textocarrinho span {
+    font-size: 30px;
+    color: #000000;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.textocarrinho p {
+    font-size: 20px;
+    color: #000000;
+    font-family: "Bebas Neue", sans-serif;
+    margin: 0;
+}
+
+.qtdcarrinho {
+    font-size: 24px;
+    color: #000000;
+    font-family: "Bebas Neue", sans-serif;
+    justify-self: center;
+}
+
+.totalcarrinho {
+    display: grid;
+    grid-template-columns: auto 150px;
+    align-items: center;
+    gap: 30px;
+    justify-self: end;
+    margin-right: 5%;
+    margin-top: 34px;
+}
+
+.totalcarrinho span {
+    font-size: 28px;
+    color: #000000;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.totalcarrinho a {
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    width: 150px;
+    height: 40px;
+    background-color: #0FB122;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-family: "Bebas Neue", sans-serif;
+    text-decoration: none;
+}
